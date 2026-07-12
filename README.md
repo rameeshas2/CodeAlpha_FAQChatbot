@@ -43,13 +43,13 @@ The application provides a clean Streamlit interface where users can interact wi
 
 ### Home Screen
 
-<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/7451b18c-be4f-4afd-a13f-93460070c871" />
+<img width="700" height="450" alt="image" src="https://github.com/user-attachments/assets/7451b18c-be4f-4afd-a13f-93460070c871" />
 
 ---
 
 ### Chat Example
 
-<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/33f7653b-def6-465a-91f6-494a188c9125" />
+<img width="700" height="450" alt="image" src="https://github.com/user-attachments/assets/33f7653b-def6-465a-91f6-494a188c9125" />
 
 
 ---
